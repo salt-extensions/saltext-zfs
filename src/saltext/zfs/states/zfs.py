@@ -510,9 +510,7 @@ def _dataset_present(
                 **{
                     "create_parent": create_parent,
                     "properties": {
-                        prop: value
-                        for prop, value in properties.items()
-                        if prop != "volsize"
+                        prop: value for prop, value in properties.items() if prop != "volsize"
                     },
                     "volume_size": volume_size,
                     "sparse": sparse,
